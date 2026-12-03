@@ -12,6 +12,7 @@ import portfolioPreview from "../assets/portfolio-preview.png"
 import reptrackPreview from "../assets/reptrack-preview.png"
 import custodialPreview from "../assets/custodial-preview.png"
 import shinoPreview from "../assets/shino-preview.png"
+import byuiFindPreview from "../assets/byui-find-preview.png";
 
 function Projects() {
   return (
@@ -301,6 +302,79 @@ function Projects() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="View the live Shino Hospitality Cleaning Services website"
+            >
+              <FiExternalLink />
+            </a>
+
+          </div>
+
+        </article>
+
+
+
+        {/* BYU-I FIND */}
+
+        <article className="project-card">
+
+          <div className="project-image">
+            <img
+              src={byuiFindPreview}
+              alt="Preview of the BYU-I Find website"
+            />
+          </div>
+
+          <h2 className="project-title">
+            BYU-I Find
+          </h2>
+
+          <p className="project-text">
+            A responsive web application designed to help BYU-Idaho
+            students discover campus resources through personalized
+            recommendations, keyword-based search, and seven resource
+            categories. Improved through user feedback and website
+            traffic analytics.
+          </p>
+
+          <div className="project-tags">
+
+            <span className="project-tag">
+              HTML5
+            </span>
+
+            <span className="project-tag">
+              CSS3
+            </span>
+
+            <span className="project-tag">
+              JavaScript
+            </span>
+
+            <span className="project-tag">
+              Figma
+            </span>
+
+            <span className="project-tag">
+              Vercel
+            </span>
+
+          </div>
+
+          <div className="project-links">
+
+            <a
+              href="https://github.com/omcore7/byui-find"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View BYU-I Find source code on GitHub"
+            >
+              <FaGithub />
+            </a>
+
+            <a
+              href="https://byui-find.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View the live BYU-I Find website"
             >
               <FiExternalLink />
             </a>
