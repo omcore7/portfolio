@@ -13,6 +13,7 @@ import reptrackPreview from "../assets/reptrack-preview.png"
 import custodialPreview from "../assets/custodial-preview.png"
 import shinoPreview from "../assets/shino-preview.png"
 import byuiFindPreview from "../assets/byui-find-preview.png";
+import lumaPreview from "../assets/luma-preview.png";
 
 function Projects() {
   return (
@@ -375,6 +376,76 @@ function Projects() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="View the live BYU-I Find website"
+            >
+              <FiExternalLink />
+            </a>
+
+          </div>
+
+        </article>
+
+        {/* LUMA */}
+
+        <article className="project-card">
+
+          <div className="project-image">
+            <img
+              src={lumaPreview}
+              alt="Preview of the Luma web application"
+            />
+          </div>
+
+          <h2 className="project-title">
+            Luma
+          </h2>
+
+          <p className="project-text">
+            A full-stack web application where users can find comforting
+            scriptures and quotes, save favorite resources, and manage
+            gratitude journal entries. Built with MVC architecture,
+            session-based authentication, and protected routes.
+          </p>
+
+          <div className="project-tags">
+
+            <span className="project-tag">
+              Node.js
+            </span>
+
+            <span className="project-tag">
+              Express
+            </span>
+
+            <span className="project-tag">
+              EJS
+            </span>
+
+            <span className="project-tag">
+              PostgreSQL
+            </span>
+
+            <span className="project-tag">
+              Render
+            </span>
+
+          </div>
+
+          <div className="project-links">
+
+            <a
+              href="https://github.com/ochoa07/luma"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Luma source code on GitHub"
+            >
+              <FaGithub />
+            </a>
+
+            <a
+              href="https://luma-n86h.onrender.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View the live Luma web application"
             >
               <FiExternalLink />
             </a>
